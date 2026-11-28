@@ -10,7 +10,8 @@ namespace Celer.Utilities
 			{ "en", "English" },
 			{ "fr", "Français" },
             { "pt", "Português (Portugal)" },
-			{ "ru", "Pусский" },
+			{ "ru", "Pусский" },	
+			{ "tr", "Türkçe" }
 		};
 
         public static string GetCurrentLangugageByValue(string key)
