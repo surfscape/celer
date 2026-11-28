@@ -318,11 +318,11 @@
                             Text="{Binding GpuVendor}" />
                         <StackPanel Margin="0,0,0,4" Orientation="Horizontal">
                             <TextBlock Foreground="{DynamicResource TextFillColorSecondaryBrush}" Text="{x:Static resx:Resource.Dashboard_GPUDriver}" />
-                            <TextBlock Foreground="{DynamicResource TextFillColorPrimaryBrush}" Text="{Binding GpuDriverVersion}" />
+                            <TextBlock Foreground="{DynamicResource TextFillColorPrimaryBrush}" Text="{Binding GpuDriverVersion, StringFormat=' {0}'}" />
                         </StackPanel>
                         <StackPanel Orientation="Horizontal">
                             <TextBlock Foreground="{DynamicResource TextFillColorSecondaryBrush}" Text="{x:Static resx:Resource.Dashboard_GPUDirectX}" />
-                            <TextBlock Foreground="{DynamicResource TextFillColorPrimaryBrush}" Text="{Binding GpuDirectXVersion}" />
+                            <TextBlock Foreground="{DynamicResource TextFillColorPrimaryBrush}" Text="{Binding GpuDirectXVersion, StringFormat=' {0}'}" />
                         </StackPanel>
 
                     </StackPanel>
