@@ -62,7 +62,7 @@ namespace Celer.ViewModels
 					new() { Title = "Dashboard", Icon = PackIconLucideKind.SquareActivity, Content = _serviceProvider.GetRequiredService<DashboardViewModel>(), VerticalScrollMode = ScrollBarVisibility.Disabled, NavigationKey = NavigationTabKey.Dashboard },
 					new() { Title = "Cleaning", Icon = PackIconLucideKind.Trash, Content = _serviceProvider.GetRequiredService<CleanEngine>(), VerticalScrollMode = ScrollBarVisibility.Disabled, NavigationKey = NavigationTabKey.Cleaning },
 					new() { Title = "Optimization", Icon = PackIconLucideKind.Rocket, Content = _serviceProvider.GetRequiredService<OptimizationViewModel>(), NavigationKey = NavigationTabKey.Optimization },
-					new() { Title = "Software", Icon = PackIconLucideKind.Package, Content = _serviceProvider.GetRequiredService<SoftwareViewModel>(), NavigationKey = NavigationTabKey.Software },
+					//TODO: new() { Title = "Software", Icon = PackIconLucideKind.Package, Content = _serviceProvider.GetRequiredService<SoftwareViewModel>(), NavigationKey = NavigationTabKey.Software },
 					new() { Title = "Maintenance", Icon = PackIconLucideKind.Wrench, Content = _serviceProvider.GetRequiredService<MaintenanceViewModel>(), NavigationKey = NavigationTabKey.Maintenance },
 					new() { Title = "Privacy & Security", Icon = PackIconLucideKind.Shield, Content = _serviceProvider.GetRequiredService<OverviewViewModel>(), NavigationKey = NavigationTabKey.PrivacySecurity }
 				];

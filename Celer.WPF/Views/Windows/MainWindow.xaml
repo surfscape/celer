@@ -126,6 +126,7 @@
                     <MenuItem
                         Command="{Binding NavigateToTabCommand}"
                         CommandParameter="Software"
+                        Visibility="Collapsed"
                         Header="{x:Static resx:Resource.Menu_View_Software}" />
                     <MenuItem
                         Command="{Binding NavigateToTabCommand}"
