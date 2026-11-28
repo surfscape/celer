@@ -402,7 +402,7 @@ FodyWeavers.xsd
 *.msp
 
 # NSIS output
-CelerSetup.exe
+Celer.WPF/setup_release.exe
 
 # Gateway Local Signatures
-/Celer.WPF/Resources/Signatures/cleaning.json
+Celer.WPF/Resources/Signatures/cleaning.json
