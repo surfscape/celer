@@ -227,7 +227,7 @@ namespace Celer.ViewModels.OptimizationVM
 			private float gpuUsage;
 
 			[ObservableProperty]
-			public long MemoryUsedMb;
+			private long memoryUsedMb;
 			public string Name { get; set; } = "Unknown";
 			public string Manufacturer { get; set; } = "Unknown";
 			public string DriverVersion { get; set; } = "N/A";
