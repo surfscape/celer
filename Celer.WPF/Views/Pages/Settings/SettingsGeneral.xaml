@@ -32,8 +32,8 @@
             </uc:CelerOption>
             <TextBlock Margin="0,8" Style="{StaticResource BodyStrongTextBlockStyle}">System Tray</TextBlock>
             <uc:CelerOption
-                Title="Quick Center"
-                Description="Enable Celer Quick Center which allows you to check various system informationa and actions right from the system tray"
+                Title="Enable Quick Center"
+                Description="Celer Quick Center allows you to check various system information like battery runtime and recycle bin right from the system tray"
                 Icon="LayoutDashboard">
                 <CheckBox
                     VerticalAlignment="Stretch"
@@ -43,7 +43,7 @@
             <TextBlock Margin="0,8" Style="{StaticResource BodyStrongTextBlockStyle}">Network</TextBlock>
             <uc:CelerOption
                 Title="Enable SurfScape Gateway Services"
-                Description="Enable SurfScape Gatway Services, these provide updates to various components of Celer without requiring to update the entire app"
+                Description="Provides updates to various components of Celer without requiring a full application update"
                 Image="/Resources/Assets/gateway_icon.png">
                 <CheckBox
                     VerticalAlignment="Stretch"
@@ -52,7 +52,7 @@
             </uc:CelerOption>
             <uc:CelerOption
                 Title="Update SurfScape Gateway on launch"
-                Description="Update Celer's signatures through the internet automatically on launch"
+                Description="Celer will check and update signatures automatically when launching."
                 Image="/Resources/Assets/gateway_icon.png">
                 <CheckBox
                     VerticalAlignment="Stretch"
