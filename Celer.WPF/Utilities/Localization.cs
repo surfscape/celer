@@ -7,7 +7,7 @@ namespace Celer.Utilities
         public readonly static Dictionary<string, string> languages = new()
         {
 			{ "de", "Deutsch" },
-			{ "en", "English (UK)" },
+			{ "en", "English" },
 			{ "fr", "Français" },
             { "pt", "Português (Portugal)" },
 			{ "ru", "Pусский" },
