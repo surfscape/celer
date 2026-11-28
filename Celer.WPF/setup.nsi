@@ -3,7 +3,7 @@
 !define VERSION "1.0.0-beta.3"
 
 Name "Celer"
-Outfile "CelerSetup.exe"
+Outfile "setup_release.exe"
 
 InstallDir "$PROGRAMFILES64\SurfScape\Celer"
 
@@ -38,7 +38,7 @@ Section
   WriteRegDWORD HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\Celer" "NoModify" 1
   WriteRegDWORD HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\Celer" "NoRepair" 1
 
-  File /r "bin\Release\net10.0-windows10.0.18362.0\win-x64\publish\*.*"
+  File /r "bin\x64\Release\net10.0-windows10.0.18362.0\*.*"
 
   CreateDirectory "$SMPROGRAMS\Celer"
 
