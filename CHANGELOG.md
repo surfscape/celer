@@ -5,6 +5,18 @@ All notable changes to Celer are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.0-beta.3-hotfix.1] - 2026-11-27
+
+### Changed
+
+- Improve grammar on some strings in general settings
+
+### Fixed
+
+- Missing resource file for Turkish
+
+[1.0.0-beta.3-hotfix.1]: https://github.com/surfscape/celer/compare/65784fc...05df266
+
 ## [1.0.0-beta.3] - 2026-11-27
 
 ### Added
