@@ -317,4 +317,16 @@
   <data name="PowerManager_FastStartupTitle" xml:space="preserve">
     <value>Ativar Inicialização Rápida</value>
   </data>
+  <data name="PowerManager_FastStartupDescription" xml:space="preserve">
+    <value>Ignora algumas verificações de hardware para acelerar o processo de arranque. Se tiver conflitos de hardware ou se estiver num sistema de arranque duplo, é recomendado desativar esta funcionalidade.</value>
+  </data>
+  <data name="PowerManager_HibernationTitle" xml:space="preserve">
+    <value>Ativar hibernação</value>
+  </data>
+  <data name="PowerManager_HibernationDescription" xml:space="preserve">
+    <value>Guarda o estado atual do sistema no disco quando é encerrado e retoma esse estado quando volta a iniciar sessão. Pode causar problemas em sistema de arranque duplo com Linux.</value>
+  </data>
+  <data name="PowerManager_BatteriesSelectorLabel" xml:space="preserve">
+    <value>Bateria atual</value>
+  </data>
 </root>
