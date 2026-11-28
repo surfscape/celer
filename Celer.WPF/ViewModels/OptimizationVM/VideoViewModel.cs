@@ -79,7 +79,6 @@ namespace Celer.ViewModels.OptimizationVM
 			{
 				var name = mo["Name"]?.ToString() ?? "Unknown";
 				var manufacturer = mo["AdapterCompatibility"]?.ToString() ?? "Unknown";
-				var totalMemory = (UInt32)(mo["AdapterRAM"] ?? 0);
 
 				UInt32? dedicated = null;
 				UInt32? shared = null;
@@ -108,7 +107,7 @@ namespace Celer.ViewModels.OptimizationVM
 					Name = name,
 					Manufacturer = manufacturer,
 					DriverVersion = mo["DriverVersion"]?.ToString() ?? "0.0.0",
-					MemoryTotalMb = totalMemory / (1024 * 1024),
+					MemoryTotalMb = dedicated,
 					DedicatedMemoryMb = dedicated,
 					SharedMemoryMb = shared,
 					MemoryUsedMb = 0,
@@ -188,7 +187,7 @@ namespace Celer.ViewModels.OptimizationVM
 						&& sensor.Name.Contains("GPU Memory Used")
 					)
 					{
-						matchedGpu.MemoryUsedMb = (ulong)(sensor.Value ?? 0);
+						matchedGpu.MemoryUsedMb = (long)(sensor.Value ?? 0);
 					}
 				}
 			}
@@ -228,11 +227,11 @@ namespace Celer.ViewModels.OptimizationVM
 			private float gpuUsage;
 
 			[ObservableProperty]
-			private ulong memoryUsedMb;
+			public long MemoryUsedMb;
 			public string Name { get; set; } = "Unknown";
 			public string Manufacturer { get; set; } = "Unknown";
 			public string DriverVersion { get; set; } = "N/A";
-			public ulong MemoryTotalMb { get; set; }
+			public uint? MemoryTotalMb { get; set; }
 			public ulong? DedicatedMemoryMb { get; set; }
 			public ulong? SharedMemoryMb { get; set; }
 			public string? AdapterType { get; set; }
