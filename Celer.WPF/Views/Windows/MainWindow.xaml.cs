@@ -25,12 +25,7 @@ public partial class MainWindow : BaseWindow
 		DataContext = _viewModel;
 		WeakReferenceMessenger.Default.Register<WindowVisibleMessage>(this, (r, m) =>
 		{
-			if (m.Value)
-			{
-				ToggleMainWindowMenu.Header = "Hide Celer";
-			}
-			else
-				ToggleMainWindowMenu.Header = "Show Celer";
+			ToggleMainWindowMenu.Header = m.Value ? "Hide Celer" : "Show Celer";
 		});
 		Activated += (_, _) => OnActivated();
 		Deactivated += (_, _) => OnDeactivated();

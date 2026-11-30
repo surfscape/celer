@@ -61,16 +61,7 @@ namespace Celer.ViewModels
 		private void OnCleanItemChanged(CleanupItem item)
 		{
 			int checkedItems = Categories.Count(cat => cat.Items.Any(item => item.IsChecked.Equals(true)));
-
-			if (item.IsChecked || checkedItems >= 1)
-			{
-				CanCleanChecked = true;
-			}
-			else
-			{
-				CanCleanChecked = false;
-			}
-
+			CanCleanChecked = item.IsChecked || checkedItems >= 1;
 		}
 
 		/* TODO: Current implementation of log contains heavy performance issues and will be replaced with a better implementation.
@@ -195,10 +186,7 @@ namespace Celer.ViewModels
 		public static Action CreateAction(JsonElement action)
 		{
 			ActionType actionType = ActionType.Empty;
-			if (action.GetProperty("type").ValueKind == JsonValueKind.String)
-				actionType = GetActionTypeFromLegacyType(action.GetProperty("type").GetString()!);
-			else
-				actionType = (ActionType)action.GetProperty("type").GetInt16();
+			actionType = action.GetProperty("type").ValueKind == JsonValueKind.String ? GetActionTypeFromLegacyType(action.GetProperty("type").GetString()!) : (ActionType)action.GetProperty("type").GetInt16();
 
 			return new Action
 			{

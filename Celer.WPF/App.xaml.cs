@@ -86,12 +86,7 @@ public partial class App : Application
 	private static void LegacyTheme()
 	{
 		if (Environment.OSVersion.Version.Build <= 26000)
-		{
-			if ((Current.ThemeMode == ThemeMode.System && IsLightLegacyTheme()) || Current.ThemeMode == ThemeMode.Light)
-				Current.Resources["WindowBackground"] = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#F3F3F3"));
-			else
-				Current.Resources["WindowBackground"] = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#202020"));
-		}
+			Current.Resources["WindowBackground"] = ((Current.ThemeMode == ThemeMode.System && IsLightLegacyTheme()) || Current.ThemeMode == ThemeMode.Light) ? new SolidColorBrush((Color)ColorConverter.ConvertFromString("#F3F3F3")) : new SolidColorBrush((Color)ColorConverter.ConvertFromString("#202020"));
 	}
 
 	private static bool IsLightLegacyTheme()

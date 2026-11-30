@@ -34,16 +34,7 @@ namespace Celer.Views.Pages.Modules
         private void ScrollViewer_ScrollChanged(object sender, ScrollChangedEventArgs e)
         {
             if (e.OriginalSource is ScrollViewer scrollViewer)
-            {
-                if (scrollViewer.VerticalOffset == scrollViewer.ScrollableHeight)
-                {
-                    autoScrollPaused = false;
-                }
-                else
-                {
-                    autoScrollPaused = true;
-                }
-            }
+                autoScrollPaused = scrollViewer.VerticalOffset != scrollViewer.ScrollableHeight;
         }
 
     }
