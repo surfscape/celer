@@ -1,6 +1,6 @@
 !include "MUI2.nsh"
 !include "FileFunc.nsh"
-!define VERSION "1.0.0-beta.3"
+!define VERSION "1.0.0-beta.4"
 
 Name "Celer"
 Outfile "setup_release.exe"

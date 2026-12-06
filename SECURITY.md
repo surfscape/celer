@@ -8,6 +8,7 @@ Celer is still in beta development phase which means that only the latest develo
 
 | Version        | Type of Support     |
 | ---------------| ---------------|
+| 1.0.0 Beta 4   | To-do |
 | 1.0.0 Beta 3   | :white_check_mark: Supported |
 | 1.0.0 Beta 2   | :x: Deprecated	  |
 | 1.0.0 Beta 1   | :x: Deprecated  |

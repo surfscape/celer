@@ -10,8 +10,8 @@
 		<UseWindowsForms>False</UseWindowsForms>
 		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
 		<Platforms>x64;x86;AnyCPU</Platforms>
-		<Version>1.0.0-beta.3</Version>
-		<InformationalVersion>1.0.0-beta.3 "Orion"</InformationalVersion>
+		<Version>1.0.0-beta.4</Version>
+		<InformationalVersion>1.0.0-beta.4 "Orion"</InformationalVersion>
 		<PublisherName>SurfScape</PublisherName>
 		<AssemblyVersion>1.0.0.0</AssemblyVersion>
 		<SelfContained>false</SelfContained>
