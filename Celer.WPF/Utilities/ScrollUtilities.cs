@@ -1,4 +1,5 @@
-﻿using System.Runtime.CompilerServices;
+﻿using System.Diagnostics;
+using System.Runtime.CompilerServices;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
@@ -123,7 +124,9 @@ public static class ScrollUtilities
 				return tab.Template?.FindName("PART_OuterScrollViewer", tab) as ScrollViewer;
 
 			DependencyObject? parent = null;
-			try { parent = VisualTreeHelper.GetParent(current); } catch { }
+			try { parent = VisualTreeHelper.GetParent(current); } catch(Exception e) {
+				Debug.WriteLine($"Couldn't find parent: {e.Message}");
+			}
 			current = parent ?? LogicalTreeHelper.GetParent(current);
 		}
 
