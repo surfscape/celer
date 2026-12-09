@@ -58,4 +58,178 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="Available" xml:space="preserve">
+    <value>Saadaval</value>
+  </data>
+  <data name="Installed" xml:space="preserve">
+    <value>Paigaldatud</value>
+  </data>
+  <data name="NotFound" xml:space="preserve">
+    <value>Ei leidu</value>
+  </data>
+  <data name="Onboarding_AutoDownloadsCheckboxLabel" xml:space="preserve">
+    <value>Käivitamisel uuenda allkirjad automaatselt</value>
+  </data>
+  <data name="Onboarding_WelcomeTitle" xml:space="preserve">
+    <value>Tere tulemast, see on Celer!</value>
+  </data>
+  <data name="Onboarding_WindowTitle" xml:space="preserve">
+    <value>Seadistused</value>
+  </data>
+  <data name="WaitMessage" xml:space="preserve">
+    <value>Ootan…</value>
+  </data>
+  <data name="TermsOfUse" xml:space="preserve">
+    <value>Kasutustingimused</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Andmekaitsepõhimõtted</value>
+  </data>
+  <data name="Menu" xml:space="preserve">
+    <value>Menüü</value>
+  </data>
+  <data name="MainWindow_GoBackTooltip" xml:space="preserve">
+    <value>Tagasi</value>
+  </data>
+  <data name="MainWindow_MenuTooltip" xml:space="preserve">
+    <value>Ava rakenduse menüü</value>
+  </data>
+  <data name="Menu_Settings" xml:space="preserve">
+    <value>_Eelistused</value>
+  </data>
+  <data name="Dashboard_Processes" xml:space="preserve">
+    <value>Protsessid</value>
+  </data>
+  <data name="Dashboard_Threads" xml:space="preserve">
+    <value>Lõimed</value>
+  </data>
+  <data name="Dashboard_Memory" xml:space="preserve">
+    <value>Mälu</value>
+  </data>
+  <data name="Dashboard_MemoryInUse" xml:space="preserve">
+    <value>Kasutuses</value>
+  </data>
+  <data name="Dashboard_MemoryAvailable" xml:space="preserve">
+    <value>Saadaval</value>
+  </data>
+  <data name="Dashboard_DrivesTitle" xml:space="preserve">
+    <value>Kettad</value>
+  </data>
+  <data name="Onboarding_LegalTitle" xml:space="preserve">
+    <value>Kasutustingimused</value>
+  </data>
+  <data name="Onboarding_LegalCheckboxLabel" xml:space="preserve">
+    <value>Ma olen läbi lugenud järgnevad dokumendid ja nõustun nendega: {0} ja {1}.</value>
+  </data>
+  <data name="GatewayTask_FailDxDiag" xml:space="preserve">
+    <value>dxDiag-i käivitamine ei õnnestunud</value>
+  </data>
+  <data name="Menu_View_Optimization" xml:space="preserve">
+    <value>_Optimeerimine</value>
+  </data>
+  <data name="Menu_View_Maintenance" xml:space="preserve">
+    <value>_Hooldus</value>
+  </data>
+  <data name="Menu_View_Opsec" xml:space="preserve">
+    <value>_Privaatsus ja turvalisus</value>
+  </data>
+  <data name="Menu_Tools" xml:space="preserve">
+    <value>_Tarvikud</value>
+  </data>
+  <data name="Menu_View_Software" xml:space="preserve">
+    <value>Tark_vara</value>
+  </data>
+  <data name="RecycleBinReady" xml:space="preserve">
+    <value>Tühjenda prügikast</value>
+  </data>
+  <data name="RecycleBinDone" xml:space="preserve">
+    <value>Tühjendatud</value>
+  </data>
+  <data name="RecycleBinCleaning" xml:space="preserve">
+    <value>Tühjendan…</value>
+  </data>
+  <data name="RecycleBinEmpty" xml:space="preserve">
+    <value>Prügikast on tühi</value>
+  </data>
+  <data name="Battery_PluggedIn" xml:space="preserve">
+    <value>Ühendatud välise toitega</value>
+  </data>
+  <data name="Battery_Unplugged" xml:space="preserve">
+    <value>Akutoitel</value>
+  </data>
+  <data name="QuickCenter_Actions" xml:space="preserve">
+    <value>Tegevused</value>
+  </data>
+  <data name="CloseCeler" xml:space="preserve">
+    <value>Sulge Celer</value>
+  </data>
+  <data name="Dashboard_Welcome" xml:space="preserve">
+    <value>Tere tulemast, see on Celer</value>
+  </data>
+  <data name="Dashboard_Title" xml:space="preserve">
+    <value>Süsteemi olek</value>
+  </data>
+  <data name="Modules_PowerManager" xml:space="preserve">
+    <value>Toitehaldus</value>
+  </data>
+  <data name="Modules_VideoManager" xml:space="preserve">
+    <value>Videohaldus</value>
+  </data>
+  <data name="Modules_MemoryManager" xml:space="preserve">
+    <value>Mäluhaldus</value>
+  </data>
+  <data name="Dashboard_LoadingMessage" xml:space="preserve">
+    <value>Laadin süsteemiteavet…</value>
+  </data>
+  <data name="Cleaning_Title" xml:space="preserve">
+    <value>Kustutan</value>
+  </data>
+  <data name="Dashboard_CPU" xml:space="preserve">
+    <value>Protsessor</value>
+  </data>
+  <data name="Dashboard_GPU" xml:space="preserve">
+    <value>Graafikaprotsessor</value>
+  </data>
+  <data name="Dashboard_GPUDriver" xml:space="preserve">
+    <value>Draiver</value>
+  </data>
+  <data name="Dashboard_GPUDirectX" xml:space="preserve">
+    <value>DirectX</value>
+  </data>
+  <data name="Internal_Translators" xml:space="preserve">
+    <value>Priit Jõerüüt 2026</value>
+  </data>
+  <data name="PowerManager_BatteryHealthTooltip" xml:space="preserve">
+    <value>Aku korrasolek</value>
+  </data>
+  <data name="Onboarding_FeaturesSubheading" xml:space="preserve">
+    <value>(seda saad hiljem seadistustest muuta)</value>
+  </data>
+  <data name="Onboarding_AutoStartupCheckboxLabel" xml:space="preserve">
+    <value>Käivita automaatselt koos Windowsiga</value>
+  </data>
+  <data name="Onboarding_AutoStartupCheckboxTooltip" xml:space="preserve">
+    <value>Käivita automaatselt koos Windowsi laadimisega. See võimaldab sul kasutada süsteemisalves leiduvad Celeri Kiirvaadet.</value>
+  </data>
+  <data name="GatewayTask_CheckInternetConnection" xml:space="preserve">
+    <value>Kontrollin internetiühenduse olemasolu</value>
+  </data>
+  <data name="GatewayTask_CleaningSignaturesUpdated" xml:space="preserve">
+    <value>Allkirjad on uuendatud</value>
+  </data>
+  <data name="GatewayTask_CheckLocalSignatures" xml:space="preserve">
+    <value>Allkirjade uuendamine ei õnnestunud. Proovin kasutada kohalikus arvutis leiduvaid allkirju.</value>
+  </data>
+  <data name="GatewayTask_FoundLocalSignatures" xml:space="preserve">
+    <value>Leidusid kohalikud allkirjad</value>
+  </data>
+  <data name="GatewayTask_DisableCleaning" xml:space="preserve">
+    <value>Ühtegi allkirja ei leidunud, arvuti puhastamist ei saa kasutada.</value>
+  </data>
+  <data name="Cleaning_PrimaryButton" xml:space="preserve">
+    <value>Alusta puhastamist</value>
+  </data>
+  <data name="Cleaning_Description" xml:space="preserve">
+    <value>Kustuta ajutised failid, kolmandate osapoolte rakenduste puhverdatud andmed ja muud mittevajalikud failid.</value>
+  </data>
 </root>
